@@ -1,0 +1,10 @@
+{
+  "name": "Vision Sync - Audiovisual Art Engine",
+  "description": "An interactive generative art piece created by Aaliyan. Uses computer vision & facial expression tracking to compose real-time music and soundscapes.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
