@@ -121,4 +121,4 @@ Vision Sync has been engineered for extreme accuracy and maximum frame rates:
 
 ## 👨‍🎨 Credits
 
-Designed, Developed & Engineered by **Aaliyan**.
+Designed, Developed & Engineered by **Aaliyan** and 20% Of the app is built using google ai studio.
